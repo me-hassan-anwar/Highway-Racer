@@ -1,0 +1,4 @@
+﻿  RaylibProject.cpp
+C:\Raylib Project\Raylib Project\RaylibProject.cpp(300,96): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+C:\Raylib Project\Raylib Project\RaylibProject.cpp(489,100): warning C4244: 'argument': conversion from 'float' to 'int', possible loss of data
+  Raylib Project.vcxproj -> C:\Raylib Project\x64\Debug\Raylib Project.exe
